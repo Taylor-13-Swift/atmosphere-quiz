@@ -1,0 +1,255 @@
+.card {
+  background: #f6faf7;
+  border: 1rpx solid #d5e2da;
+}
+
+.sky {
+  position: relative;
+  height: 300rpx;
+  overflow: hidden;
+}
+
+.sky-dew { background: #d7eee6; }
+.sky-sun { background: #f3ddb8; }
+.sky-tide { background: #f0c2a4; }
+.sky-rain { background: #c5d0d8; }
+.sky-moon { background: #1f3338; }
+.sky-snow { background: #e4ebef; }
+
+.dew-orb {
+  position: absolute;
+  left: 70rpx;
+  bottom: 70rpx;
+  width: 88rpx;
+  height: 88rpx;
+  border-radius: 50%;
+  background: #f7fbf8;
+}
+.dew-hill {
+  position: absolute;
+  left: -8%;
+  right: -8%;
+  bottom: -48rpx;
+  height: 150rpx;
+  background: #b7d8cc;
+  border-radius: 50% 50% 0 0;
+}
+.dew-dot {
+  position: absolute;
+  width: 10rpx;
+  height: 10rpx;
+  border-radius: 50%;
+  background: #f4fbf7;
+}
+.d1 { left: 430rpx; top: 48rpx; }
+.d2 { left: 500rpx; top: 80rpx; }
+
+.sun-orb {
+  position: absolute;
+  right: 70rpx;
+  top: 48rpx;
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background: #fff4d8;
+}
+.sun-frame {
+  position: absolute;
+  left: 64rpx;
+  top: 48rpx;
+  width: 150rpx;
+  height: 210rpx;
+  border: 6rpx solid #e2c48a;
+  background: #f7e7c8;
+}
+.sun-bar {
+  position: absolute;
+  left: 64rpx;
+  top: 150rpx;
+  width: 162rpx;
+  height: 6rpx;
+  background: #e2c48a;
+}
+.sun-sill {
+  position: absolute;
+  left: 86rpx;
+  top: 190rpx;
+  width: 110rpx;
+  height: 16rpx;
+  background: #efc56a;
+}
+
+.tide-sea {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 130rpx;
+  background: #3f6f78;
+}
+.tide-sun {
+  position: absolute;
+  left: 50%;
+  bottom: 98rpx;
+  width: 48rpx;
+  height: 48rpx;
+  margin-left: -24rpx;
+  border-radius: 50%;
+  background: #fff1dc;
+}
+.tide-line {
+  position: absolute;
+  left: 24rpx;
+  right: 24rpx;
+  height: 4rpx;
+  background: #d7ecec;
+}
+.l1 { bottom: 70rpx; }
+.l2 { bottom: 36rpx; background: #9fc9cc; }
+
+.rain-drop {
+  position: absolute;
+  width: 4rpx;
+  height: 36rpx;
+  background: #8ea0ad;
+}
+.r1 { left: 70rpx; top: 24rpx; }
+.r2 { left: 160rpx; top: 16rpx; }
+.r3 { left: 260rpx; top: 30rpx; }
+.r4 { left: 420rpx; top: 18rpx; }
+.book { position: absolute; bottom: 24rpx; }
+.b1 { right: 210rpx; width: 28rpx; height: 110rpx; background: #6d8b84; }
+.b2 { right: 176rpx; width: 24rpx; height: 96rpx; background: #8aa39a; }
+.b3 { right: 128rpx; width: 36rpx; height: 124rpx; background: #3f5c56; }
+.b4 { right: 90rpx; width: 24rpx; height: 88rpx; background: #d7c4a4; }
+
+.moon-orb {
+  position: absolute;
+  right: 80rpx;
+  top: 36rpx;
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  background: #e7efe8;
+}
+.moon-rail {
+  position: absolute;
+  left: 56rpx;
+  top: 130rpx;
+  width: 280rpx;
+  height: 120rpx;
+  border: 4rpx solid #d5e4dc;
+  background:
+    linear-gradient(#8eaaa4, #8eaaa4) 0 28rpx / 100% 4rpx no-repeat,
+    linear-gradient(#8eaaa4, #8eaaa4) 0 60rpx / 100% 4rpx no-repeat,
+    linear-gradient(#8eaaa4, #8eaaa4) 0 92rpx / 100% 4rpx no-repeat;
+}
+.moon-lamp {
+  position: absolute;
+  left: 250rpx;
+  top: 188rpx;
+  width: 28rpx;
+  height: 28rpx;
+  background: #f2d48a;
+}
+
+.snow-dot {
+  position: absolute;
+  width: 8rpx;
+  height: 8rpx;
+  border-radius: 50%;
+  background: #ffffff;
+}
+.s1 { left: 70rpx; top: 40rpx; }
+.s2 { left: 150rpx; top: 90rpx; }
+.s3 { left: 230rpx; top: 36rpx; }
+.snow-window {
+  position: absolute;
+  right: 70rpx;
+  top: 70rpx;
+  width: 160rpx;
+  height: 140rpx;
+  background: #f7f4ee;
+  border: 2rpx solid #c5d0d4;
+}
+.snow-light {
+  position: absolute;
+  right: 96rpx;
+  top: 104rpx;
+  width: 108rpx;
+  height: 72rpx;
+  background: #f0c27a;
+}
+
+.body { padding: 36rpx 36rpx 40rpx; }
+.kicker { color: #3e534c; font-size: 28rpx; }
+.title {
+  margin-top: 8rpx;
+  font-size: 64rpx;
+  font-weight: 650;
+  line-height: 1.2;
+}
+.line { margin-top: 24rpx; }
+.tags { margin-top: 20rpx; color: #3e534c; }
+.name-label {
+  display: block;
+  margin-top: 32rpx;
+  color: #3e534c;
+  font-size: 28rpx;
+}
+.name-input {
+  margin-top: 12rpx;
+  padding: 16rpx 20rpx;
+  border: 1rpx solid #b7c9c0;
+  background: #ffffff;
+}
+.share {
+  margin-top: 28rpx;
+  padding-top: 24rpx;
+  border-top: 1rpx solid #b7c9c0;
+}
+.pair { margin-top: 16rpx; color: #3e534c; }
+
+.solid,
+.ghost {
+  display: block;
+  width: 100%;
+  margin: 16rpx 0 0;
+  padding: 24rpx 28rpx;
+  border-radius: 0;
+  text-align: left;
+  font-size: 34rpx;
+  line-height: 1.4;
+}
+.solid {
+  margin-top: 28rpx;
+  background: #1b2a26;
+  color: #f6faf7;
+}
+.ghost {
+  background: transparent;
+  color: #1b2a26;
+  border: 1rpx solid #1b2a26;
+}
+.solid::after,
+.ghost::after { border: 0; }
+
+.toast {
+  min-height: 40rpx;
+  margin-top: 16rpx;
+  color: #3e534c;
+  font-size: 28rpx;
+}
+.fine {
+  margin-top: 12rpx;
+  color: #3e534c;
+  font-size: 28rpx;
+}
+
+.poster {
+  position: fixed;
+  left: -4000px;
+  top: 0;
+  width: 320px;
+  height: 640px;
+}

@@ -1,0 +1,33 @@
+.title {
+  font-size: 68rpx;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.lead {
+  margin-top: 28rpx;
+  color: #3e534c;
+}
+
+.start {
+  display: block;
+  width: 100%;
+  margin: 56rpx 0 0;
+  padding: 28rpx 32rpx;
+  border-radius: 0;
+  background: #1b2a26;
+  color: #f6faf7;
+  text-align: left;
+  font-size: 34rpx;
+  line-height: 1.4;
+}
+
+.start::after {
+  border: 0;
+}
+
+.fine {
+  margin-top: 36rpx;
+  color: #3e534c;
+  font-size: 28rpx;
+}

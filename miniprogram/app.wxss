@@ -1,0 +1,15 @@
+page {
+  background: #d7e6df;
+  color: #1b2a26;
+  font-size: 34rpx;
+  line-height: 1.55;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.wrap {
+  padding: 48rpx 40rpx 80rpx;
+}
+
+.serif {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+}

@@ -1,0 +1,54 @@
+.kicker {
+  color: #3e534c;
+  font-size: 30rpx;
+}
+
+.bar {
+  height: 6rpx;
+  margin: 16rpx 0 44rpx;
+  background: #c5d5cc;
+}
+
+.bar-fill {
+  height: 100%;
+  background: #1b2a26;
+}
+
+.q-title {
+  font-size: 52rpx;
+  font-weight: 650;
+  line-height: 1.35;
+  margin-bottom: 36rpx;
+}
+
+.choice {
+  width: 100%;
+  margin: 0 0 20rpx;
+  padding: 26rpx 28rpx;
+  border: 1rpx solid #b7c9c0;
+  border-radius: 0;
+  background: transparent;
+  color: #1b2a26;
+  text-align: left;
+  font-size: 34rpx;
+  line-height: 1.4;
+}
+
+.choice::after {
+  border: 0;
+}
+
+.back {
+  margin: 32rpx 0 0;
+  padding: 0;
+  background: transparent;
+  color: #3e534c;
+  text-align: left;
+  font-size: 30rpx;
+  text-decoration: underline;
+  line-height: 1.4;
+}
+
+.back::after {
+  border: 0;
+}
