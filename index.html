@@ -199,7 +199,7 @@
     background: var(--slip);
     color: var(--ink);
   }
-  .choice:hover, .actions .ghost:hover, .back:hover, .start:hover, .actions .solid:hover {
+  .choice:hover, .actions .ghost:hover, .back:hover, .start:hover {
     background: var(--slip-hot);
   }
   .choice:active, .start:active, .actions button:active, .back:active { transform: scale(0.97); }
@@ -209,11 +209,17 @@
     font-weight: 700;
   }
   .choice.is-on:hover { background: var(--water); }
-  .start, .actions .solid {
+  .start {
     background: var(--mist);
     color: var(--ink);
     font-weight: 700;
   }
+  .actions .solid {
+    background: var(--ink);
+    color: var(--mist);
+    font-weight: 700;
+  }
+  .actions .solid:hover { background: #243036; }
   .start { margin-top: 22px; }
   .back { margin-top: 14px; padding: 10px 14px; }
   .keys { display: none; margin-top: 12px; color: var(--quiet); font-size: 14px; }
@@ -404,6 +410,13 @@ function pairLine(a, b) {
   return PAIRS[key] || "";
 }
 
+function leaveSample() {
+  const url = new URL(location.href);
+  if (!url.searchParams.has("sample")) return;
+  url.searchParams.delete("sample");
+  history.replaceState(null, "", url);
+}
+
 function shareUrl(id) {
   const url = new URL(location.href);
   url.searchParams.delete("sample");
@@ -455,7 +468,7 @@ function renderHome() {
   start.className = "start";
   start.type = "button";
   start.textContent = "开始测试";
-  start.addEventListener("click", () => { step = 0; render(); });
+  start.addEventListener("click", () => { leaveSample(); step = 0; render(); });
   app.append(sill, h, lead);
   if (fromId) {
     const friend = document.createElement("p");
@@ -633,6 +646,7 @@ function renderResult() {
     }
   });
   again.addEventListener("click", () => {
+    leaveSample();
     picks.length = 0;
     step = 0;
     render();
