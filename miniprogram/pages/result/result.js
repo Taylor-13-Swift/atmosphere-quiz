@@ -158,6 +158,10 @@ Page({
       shareLine: "我的光线是" + item.name + "。你呢？",
       pairText
     });
+    wx.setNavigationBarColor({
+      frontColor: id === "moon" ? "#ffffff" : "#000000",
+      backgroundColor: item.sky
+    });
   },
   onNick(event) {
     const nick = event.detail.value || "";

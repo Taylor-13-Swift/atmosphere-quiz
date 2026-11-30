@@ -1,33 +1,109 @@
+.page {
+  min-height: 100vh;
+  background: #d7eee6;
+}
+
+.sky {
+  position: relative;
+  height: 560rpx;
+  overflow: hidden;
+  background: linear-gradient(180deg, #f4fbf7 0%, #d7eee6 58%, #c5e2d6 100%);
+}
+
+.halo {
+  position: absolute;
+  left: 78rpx;
+  top: 150rpx;
+  width: 180rpx;
+  height: 180rpx;
+  border-radius: 50%;
+  background: rgba(255, 248, 230, 0.85);
+}
+
+.sun {
+  position: absolute;
+  left: 118rpx;
+  top: 190rpx;
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background: #fff8e8;
+  animation: lift 7s ease-in-out infinite alternate;
+}
+
+.mist {
+  position: absolute;
+  height: 18rpx;
+  border-radius: 18rpx;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.m1 {
+  left: 40rpx;
+  right: 180rpx;
+  top: 250rpx;
+}
+
+.m2 {
+  left: 220rpx;
+  right: 48rpx;
+  top: 300rpx;
+}
+
+.ridge {
+  position: absolute;
+  left: -12%;
+  right: -12%;
+  border-radius: 50% 50% 0 0;
+}
+
+.far {
+  bottom: 40rpx;
+  height: 180rpx;
+  background: #c5ddd2;
+}
+
+.near {
+  bottom: -70rpx;
+  height: 200rpx;
+  background: #9ecbbd;
+}
+
+.sheet {
+  position: relative;
+  margin: -72rpx 28rpx 0;
+  padding: 40rpx 32rpx 48rpx;
+  background: #f7fbf8;
+}
+
 .title {
-  font-size: 68rpx;
-  font-weight: 650;
-  line-height: 1.25;
+  font-size: 64rpx;
+  line-height: 1.2;
 }
 
 .lead {
-  margin-top: 28rpx;
+  margin-top: 20rpx;
   color: #3e534c;
 }
 
 .start {
-  display: block;
-  width: 100%;
-  margin: 56rpx 0 0;
+  margin-top: 36rpx;
   padding: 28rpx 32rpx;
-  border-radius: 0;
   background: #1b2a26;
   color: #f6faf7;
-  text-align: left;
-  font-size: 34rpx;
-  line-height: 1.4;
 }
 
-.start::after {
-  border: 0;
+.start-hover {
+  background: #243833;
 }
 
 .fine {
-  margin-top: 36rpx;
+  margin-top: 28rpx;
   color: #3e534c;
-  font-size: 28rpx;
+  font-size: 26rpx;
+}
+
+@keyframes lift {
+  from { transform: translateY(16rpx); }
+  to { transform: translateY(0); }
 }

@@ -1,4 +1,6 @@
 {
   "navigationBarTitleText": "氛围感小测馆",
+  "navigationBarBackgroundColor": "#d7eee6",
+  "backgroundColor": "#d7eee6",
   "usingComponents": {}
 }

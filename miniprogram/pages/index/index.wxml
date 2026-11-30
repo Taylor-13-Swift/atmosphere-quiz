@@ -1,6 +1,16 @@
-<view class="wrap">
-  <view class="title serif">氛围感小测馆</view>
-  <view class="lead">测测你的光线。七个很轻的选择，结束时给你一张可以截图的卡片。六个结果没有好坏。</view>
-  <button class="start" bindtap="start">开始测试</button>
-  <view class="fine">不用登录。不转发也能看完整结果。仅供娱乐，趣味玩梗，不是心理测评，也不预测什么。</view>
+<view class="page">
+  <view class="sky">
+    <view class="halo"></view>
+    <view class="sun"></view>
+    <view class="mist m1"></view>
+    <view class="mist m2"></view>
+    <view class="ridge far"></view>
+    <view class="ridge near"></view>
+  </view>
+  <view class="sheet">
+    <view class="title serif">氛围感小测馆</view>
+    <view class="lead">测测你的光线。七个很轻的选择，结束时给你一张可以截图的卡片。六个结果没有好坏。</view>
+    <view class="start" hover-class="start-hover" bindtap="start">开始测试</view>
+    <view class="fine">不用登录。不转发也能看完整结果。仅供娱乐，趣味玩梗，不是心理测评，也不预测什么。</view>
+  </view>
 </view>

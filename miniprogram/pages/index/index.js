@@ -6,6 +6,12 @@ Page({
       getApp().globalData.fromId = options.from;
     }
   },
+  onShow() {
+    wx.setNavigationBarColor({
+      frontColor: "#000000",
+      backgroundColor: "#d7eee6"
+    });
+  },
   start() {
     getApp().globalData.picks = [];
     wx.navigateTo({ url: "/pages/quiz/quiz" });

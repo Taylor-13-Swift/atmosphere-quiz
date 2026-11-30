@@ -13,6 +13,12 @@ Page({
     this.picks = [];
     this.showStep(0);
   },
+  onShow() {
+    wx.setNavigationBarColor({
+      frontColor: "#000000",
+      backgroundColor: "#f6f1e4"
+    });
+  },
   showStep(step) {
     const question = quiz.QUESTIONS[step];
     this.setData({

@@ -1,35 +1,42 @@
-<view class="wrap">
+<view class="page tone-{{id}}">
   <view class="card">
     <view class="sky sky-{{id}}">
       <block wx:if="{{id === 'dew'}}">
+        <view class="dew-halo"></view>
         <view class="dew-orb"></view>
+        <view class="dew-mist"></view>
+        <view class="dew-hill far"></view>
         <view class="dew-hill"></view>
-        <view class="dew-dot d1"></view>
-        <view class="dew-dot d2"></view>
       </block>
       <block wx:elif="{{id === 'sun'}}">
+        <view class="sun-glow"></view>
         <view class="sun-orb"></view>
         <view class="sun-frame"></view>
         <view class="sun-bar"></view>
         <view class="sun-sill"></view>
+        <view class="sun-floor"></view>
       </block>
       <block wx:elif="{{id === 'tide'}}">
         <view class="tide-sea"></view>
         <view class="tide-sun"></view>
         <view class="tide-line l1"></view>
         <view class="tide-line l2"></view>
+        <view class="tide-line l3"></view>
       </block>
       <block wx:elif="{{id === 'rain'}}">
         <view class="rain-drop r1"></view>
         <view class="rain-drop r2"></view>
         <view class="rain-drop r3"></view>
         <view class="rain-drop r4"></view>
+        <view class="rain-drop r5"></view>
+        <view class="rain-lamp"></view>
         <view class="book b1"></view>
         <view class="book b2"></view>
         <view class="book b3"></view>
         <view class="book b4"></view>
       </block>
       <block wx:elif="{{id === 'moon'}}">
+        <view class="moon-halo"></view>
         <view class="moon-orb"></view>
         <view class="moon-rail"></view>
         <view class="moon-lamp"></view>
@@ -38,11 +45,12 @@
         <view class="snow-dot s1"></view>
         <view class="snow-dot s2"></view>
         <view class="snow-dot s3"></view>
+        <view class="snow-dot s4"></view>
         <view class="snow-window"></view>
         <view class="snow-light"></view>
       </block>
     </view>
-    <view class="body">
+    <view class="sheet">
       <view class="kicker">你的光线</view>
       <view class="title serif">{{name}}</view>
       <view class="line">{{line}}</view>
@@ -58,9 +66,9 @@
       <view wx:if="{{pairText}}" class="pair">{{pairText}}</view>
     </view>
   </view>
-  <button class="solid" bindtap="saveCard">保存图片</button>
-  <button class="ghost" open-type="share">发给朋友</button>
-  <button class="ghost" bindtap="again">再测一次</button>
+  <view class="solid" hover-class="solid-hover" bindtap="saveCard">保存图片</view>
+  <button class="ghost" hover-class="ghost-hover" open-type="share">发给朋友</button>
+  <view class="ghost" hover-class="ghost-hover" bindtap="again">再测一次</view>
   <view class="toast">{{toast}}</view>
   <view class="fine">截图这张卡就可以发。不用转发也能看完整结果。仅供娱乐，趣味玩梗，不是心理测评。</view>
 </view>

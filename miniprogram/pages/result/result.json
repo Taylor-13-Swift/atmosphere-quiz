@@ -1,4 +1,6 @@
 {
   "navigationBarTitleText": "你的光线",
+  "navigationBarBackgroundColor": "#d7eee6",
+  "backgroundColor": "#d7eee6",
   "usingComponents": {}
 }

@@ -6,16 +6,12 @@
   ],
   "window": {
     "navigationBarTitleText": "氛围感小测馆",
-    "navigationBarBackgroundColor": "#d7e6df",
+    "navigationBarBackgroundColor": "#d7eee6",
     "navigationBarTextStyle": "black",
-    "backgroundColor": "#d7e6df",
+    "backgroundColor": "#d7eee6",
     "backgroundTextStyle": "dark"
   },
   "style": "v2",
   "sitemapLocation": "sitemap.json",
-  "permission": {
-    "scope.writePhotosAlbum": {
-      "desc": "把结果卡保存到相册，方便你自己发朋友圈"
-    }
-  }
+  "lazyCodeLoading": "requiredComponents"
 }
